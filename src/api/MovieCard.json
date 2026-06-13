@@ -1,0 +1,63 @@
+[
+
+  {
+  "name":"Crash Landin on You",
+  "id":"Crash Landing",
+  "img_url":"landing.png",
+  "rating":"8.1",
+  "description":"A wealthy South Korean woman accidentally lands in North Korea while paragliding. A North Korean soldier helps her hide and return home, but they slowly fall in love.",
+  "Genre":" Romance, Comedy, Drama"
+  
+  },
+  {
+ "name":"Queen of Tears",
+  "id":"queen",
+  "img_url":"queen.png",
+  "rating":"9.7",
+  "description":"A married couple faces a serious crisis in their relationship. As they struggle to stay together, they rediscover love and trust.",
+  "Genre":" Romance, Drama"
+
+  },
+
+
+  {
+
+  "name":"Goblin",
+  "id":"goblin",
+   "img_url":"golbin.png",
+  "rating":"7.5",
+  "description":"An immortal goblin searches for the one person who can end his curse. Along the way, he finds friendship, love, and meaning in life.",
+  "Genre":" Fantasy, Romance, Drama"
+    
+  },
+    {
+
+  "name":"Reply 1988",
+  "id":"1988",
+   "img_url":"1988.png",
+  "rating":"9.9",
+  "description":"The story follows five childhood friends and their families living in the same neighborhood in 1988 Seoul.",
+  "Genre":"Family, Friendship, Slice of Life"
+    
+  },
+    {
+
+  "name":"Moving",
+  "id":"moving",
+   "img_url":"moving.png",
+  "rating":"8.9",
+  "description":"Teenagers with superpowers try to live normal lives while hidden secrets from their parents' pasts begin to surface.",
+  "Genre":"Action, Superhero, Drama"
+    
+  },
+   {
+
+  "name":"Squid Game",
+  "id":"Squid Game",
+   "img_url":"game.png",
+  "rating":"5.5",
+  "description":"People drowning in debt compete in deadly versions of children's games for a massive cash prize.",
+  "Genre":"Thriller, Survival, Mystery"
+    
+  }
+]
